@@ -15,7 +15,7 @@ The report has four pages: a national overview, plus deep dives into the Preside
 ## 💡 What I Learnt
 - Data sourcing, transformation and inputing
 - How to clean using excel formulas
-- How to visualize using Powebi
+- How to visualize using Powerbi
 
 ## ✅ Key insights
 1. The budget totals about 46T, split roughly 13T capital, 19T overhead and 14T personnel. Overhead is the largest component.
